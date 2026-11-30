@@ -12,7 +12,8 @@ few-shot examples, role-based composition, and model-cost-aware routing —
 all in pure Python.
 
 ```bash
-pip install tiny-prompt
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-prompt.git
 ```
 
 ## Quick Start
