@@ -13,7 +13,7 @@ all in pure Python.
 
 ```bash
 # From GitHub (recommended -- not yet on PyPI)
-pip install https://github.com/hussain-alsaibai/tiny-prompt.git
+pip install git+https://github.com/hussain-alsaibai/tiny-prompt.git
 ```
 
 ## Quick Start
